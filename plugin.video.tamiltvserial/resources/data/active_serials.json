@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:05:23.973772Z",
+  "updated": "2026-11-28T20:20:23.274132Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -11,7 +11,7 @@
       {
         "name": "Abirami",
         "folder": "abirami",
-        "count": 51,
+        "count": 52,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -65,7 +65,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 107,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -113,18 +113,13 @@
             "date": "20-11-2026",
             "title": "Annam 20-11-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/annam-20-11-2026-sun-tv-serial/"
-          },
-          {
-            "date": "19-11-2026",
-            "title": "Annam 19-11-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/annam-19-11-2026-sun-tv-serial/"
           }
         ]
       },
       {
         "name": "Bhairavi",
         "folder": "bhairavi",
-        "count": 29,
+        "count": 30,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -188,10 +183,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Ethir Neechal 28-11-2026 | Sun TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Ethir Neechal 29-11-2026 | Sun TV Serial",
         "id": 6344,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Ethir Neechal 29-11-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/ethir-neechal-thodargirathu-29-11-2026-sun-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Ethir Neechal 28-11-2026 | Sun TV Serial",
@@ -242,7 +242,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 103,
+        "count": 104,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -290,11 +290,6 @@
             "date": "20-11-2026",
             "title": "Iru Malargal 20-11-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/iru-malargal-20-11-2026-sun-tv-serial/"
-          },
-          {
-            "date": "19-11-2026",
-            "title": "Iru Malargal 19-11-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/iru-malargal-19-11-2026-sun-tv-serial/"
           }
         ]
       },
@@ -355,7 +350,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 103,
+        "count": 104,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -403,11 +398,6 @@
             "date": "20-11-2026",
             "title": "Lakshmi 20-11-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/lakshmi-20-11-2026-sun-tv-serial/"
-          },
-          {
-            "date": "19-11-2026",
-            "title": "Lakshmi 19-11-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/lakshmi-19-11-2026-sun-tv-serial/"
           }
         ]
       },
@@ -419,10 +409,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Malli 28-11-2026 | Sun TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Malli 29-11-2026 | Sun TV Serial",
         "id": 6620,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Malli 29-11-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/malli-29-11-2026-sun-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Malli 28-11-2026 | Sun TV Serial",
@@ -528,7 +523,7 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 106,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -641,10 +636,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Singappenne 28-11-2026 | Sun TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Singappenne 29-11-2026 | Sun TV Serial",
         "id": 6340,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Singappenne 29-11-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/singappenne-29-11-2026-sun-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Singappenne 28-11-2026 | Sun TV Serial",
@@ -690,7 +690,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 104,
+        "count": 105,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -738,11 +738,6 @@
             "date": "20-11-2026",
             "title": "Siragugal 20-11-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/siragugal-20-11-2026-sun-tv-serial/"
-          },
-          {
-            "date": "19-11-2026",
-            "title": "Siragugal 19-11-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/siragugal-19-11-2026-sun-tv-serial/"
           }
         ]
       },
@@ -810,10 +805,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Ayyanar Thunai 28-11-2026 | Vijay TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Ayyanar Thunai 29-11-2026 | Vijay TV Serial",
         "id": 6698,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Ayyanar Thunai 29-11-2026 | Vijay TV Serial",
+            "page": "https://tamildhol.my/ayyanar-thunai-29-11-2026-vijay-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Ayyanar Thunai 28-11-2026 | Vijay TV Serial",
@@ -991,11 +991,6 @@
             "date": "17-11-2026",
             "title": "Chinna Marumagal 17-11-2026 | Vijay TV Serial",
             "page": "https://tamildhol.my/chinna-marumagal-17-11-2026-vijay-tv-serial/"
-          },
-          {
-            "date": "16-11-2026",
-            "title": "Chinna Marumagal 16-11-2026 | Vijay TV Serial",
-            "page": "https://tamildhol.my/chinna-marumagal-16-11-2026-vijay-tv-serial/"
           }
         ]
       },
@@ -1193,11 +1188,6 @@
             "date": "17-11-2026",
             "title": "Onna Irukka Kaththukanum 17-11-2026 | Vijay TV Serial",
             "page": "https://tamildhol.my/onna-irukka-kaththukanum-17-11-2026-vijay-tv-serial/"
-          },
-          {
-            "date": "16-11-2026",
-            "title": "Onna Irukka Kaththukanum 16-11-2026 | Vijay TV Serial",
-            "page": "https://tamildhol.my/onna-irukka-kaththukanum-16-11-2026-vijay-tv-serial/"
           }
         ]
       },
@@ -1209,10 +1199,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Pandian Stores 28-11-2026 | Vijay TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Pandian Stores 29-11-2026 | Vijay TV Serial",
         "id": 6359,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Pandian Stores 29-11-2026 | Vijay TV Serial",
+            "page": "https://tamildhol.my/pandian-stores-2-29-11-2026-vijay-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Pandian Stores 28-11-2026 | Vijay TV Serial",
@@ -1273,10 +1268,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "28-11-2026",
-        "latest_title": "Siragadikka Aasai 28-11-2026 | Vijay TV Serial",
+        "latest_date": "29-11-2026",
+        "latest_title": "Siragadikka Aasai 29-11-2026 | Vijay TV Serial",
         "id": 6357,
         "recent_episodes": [
+          {
+            "date": "29-11-2026",
+            "title": "Siragadikka Aasai 29-11-2026 | Vijay TV Serial",
+            "page": "https://tamildhol.my/siragadikka-aasai-29-11-2026-vijay-tv-serial/"
+          },
           {
             "date": "28-11-2026",
             "title": "Siragadikka Aasai 28-11-2026 | Vijay TV Serial",
@@ -1336,11 +1336,6 @@
             "date": "17-11-2026",
             "title": "Siragadikka Aasai 17-11-2026 | Vijay TV Serial",
             "page": "https://tamildhol.my/siragadikka-aasai-17-11-2026-vijay-tv-serial/"
-          },
-          {
-            "date": "16-11-2026",
-            "title": "Siragadikka Aasai 16-11-2026 | Vijay TV Serial",
-            "page": "https://tamildhol.my/siragadikka-aasai-16-11-2026-vijay-tv-serial/"
           }
         ]
       },
@@ -1474,11 +1469,6 @@
             "date": "17-11-2026",
             "title": "Thaai Maaman 17-11-2026 | Vijay TV Serial",
             "page": "https://tamildhol.my/thaai-maaman-17-11-2026-vijay-tv-serial/"
-          },
-          {
-            "date": "16-11-2026",
-            "title": "Thaai Maaman 16-11-2026 | Vijay TV Serial",
-            "page": "https://tamildhol.my/thaai-maaman-16-11-2026-vijay-tv-serial/"
           }
         ]
       },
@@ -1551,7 +1541,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 105,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1610,7 +1600,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 111,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1718,7 +1708,7 @@
       {
         "name": "Enna Solla Pogirai",
         "folder": "enna-solla-pogirai",
-        "count": 103,
+        "count": 105,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1777,7 +1767,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1836,7 +1826,7 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 163,
+        "count": 165,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1895,7 +1885,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 110,
+        "count": 111,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1949,7 +1939,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 129,
+        "count": 130,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2057,7 +2047,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 105,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2165,7 +2155,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 110,
+        "count": 111,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2288,7 +2278,7 @@
       {
         "name": "Vasudha",
         "folder": "vasudha",
-        "count": 101,
+        "count": 103,
         "sources": [
           "tamildhol",
           "tamiltvserial"
