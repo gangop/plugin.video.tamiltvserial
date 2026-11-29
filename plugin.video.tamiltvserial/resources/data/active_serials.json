@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:20:23.274132Z",
+  "updated": "2026-11-29T07:42:40.984964Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -178,7 +178,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 123,
+        "count": 124,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -404,7 +404,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 126,
+        "count": 127,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -631,7 +631,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 120,
+        "count": 121,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -800,7 +800,7 @@
       {
         "name": "Ayyanar Thunai",
         "folder": "ayyanar-thunai",
-        "count": 124,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1194,7 +1194,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 124,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1263,7 +1263,7 @@
       {
         "name": "Siragadikka Aasai",
         "folder": "siragadikka-aasai",
-        "count": 124,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2339,12 +2339,12 @@
       {
         "name": "CID Tamil",
         "folder": "cid-tamil",
-        "count": 9,
+        "count": 10,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "22-11-2026",
-        "latest_title": "CID Tamil 22-11-2026 | Episode 9 | Sony Vizha Tv Serial",
+        "latest_date": "28-11-2026",
+        "latest_title": "CID Tamil 28-11-2026 | Episode 10 | Sony Vizha Tv Serial",
         "id": 6819
       },
       {
