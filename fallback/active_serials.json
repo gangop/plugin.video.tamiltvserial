@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:42:58.724306Z",
+  "updated": "2026-11-30T08:43:51.308315Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -11,7 +11,7 @@
       {
         "name": "Abirami",
         "folder": "abirami",
-        "count": 52,
+        "count": 53,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -291,7 +291,7 @@
       {
         "name": "Kurinji",
         "folder": "kurinji",
-        "count": 52,
+        "count": 53,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -572,7 +572,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 105,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -744,7 +744,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 105,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -800,7 +800,7 @@
       {
         "name": "Ayyanar Thunai",
         "folder": "ayyanar-thunai",
-        "count": 125,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -879,7 +879,7 @@
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 90,
+        "count": 91,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -938,7 +938,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 91,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -997,7 +997,7 @@
       {
         "name": "Kadhal Kadhal Kadhal",
         "folder": "kadhal-kadhal-kadhal",
-        "count": 98,
+        "count": 99,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1066,7 +1066,7 @@
       {
         "name": "Kanmani Anbudan",
         "folder": "kanmani-anbudan",
-        "count": 104,
+        "count": 105,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1135,7 +1135,7 @@
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 90,
+        "count": 91,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1194,7 +1194,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 125,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1263,7 +1263,7 @@
       {
         "name": "Siragadikka Aasai",
         "folder": "siragadikka-aasai",
-        "count": 125,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1342,7 +1342,7 @@
       {
         "name": "Suttum Vizhi Sudare",
         "folder": "suttum-vizhi-sudare",
-        "count": 105,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1411,7 +1411,7 @@
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 89,
+        "count": 90,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1470,7 +1470,7 @@
       {
         "name": "Thendrale Mella Pesu",
         "folder": "thendrale-mella-pesu",
-        "count": 104,
+        "count": 105,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1767,13 +1767,13 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 110,
+        "count": 111,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "29-11-2026",
-        "latest_title": "Idhayam 29-11-2026 | Zee Tamil Serial",
+        "latest_date": "30-11-2026",
+        "latest_title": "Idhayam 30-11-2026 | Episode 1168 | Zee Tamil Serial",
         "id": 6378,
         "recent_episodes": [
           {
@@ -2219,13 +2219,13 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 111,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "29-11-2026",
-        "latest_title": "Varisu 29-11-2026 | Zee Tamil Serial",
+        "latest_date": "30-11-2026",
+        "latest_title": "Varisu 30-11-2026 | Episode 446 | Zee Tamil Serial",
         "id": 6720,
         "recent_episodes": [
           {
