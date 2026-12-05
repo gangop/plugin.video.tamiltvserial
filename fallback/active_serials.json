@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:00:09.154510Z",
+  "updated": "2026-12-05T08:03:29.664710Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -65,7 +65,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -242,7 +242,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -360,7 +360,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -523,7 +523,7 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -685,7 +685,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -810,8 +810,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Ayyanar Thunai 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Ayyanar Thunai 05-12-2026 | Episode 591 | Vijay Tv Serial",
         "id": 6698,
         "recent_episodes": [
           {
@@ -874,7 +874,7 @@
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -938,7 +938,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 96,
+        "count": 95,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1007,8 +1007,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Kadhal Kadhal Kadhal 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Kadhal Kadhal Kadhal 05-12-2026 | Episode 119 | Vijay Tv Serial",
         "id": 6773,
         "recent_episodes": [
           {
@@ -1076,8 +1076,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Kanmani Anbudan 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Kanmani Anbudan 05-12-2026 | Episode 675 | Vijay Tv Serial",
         "id": 6670,
         "recent_episodes": [
           {
@@ -1140,7 +1140,7 @@
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1209,8 +1209,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Pandian Stores 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Pandian Stores 05-12-2026 | Episode 968 | Vijay Tv Serial",
         "id": 6359,
         "recent_episodes": [
           {
@@ -1283,8 +1283,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Siragadikka Aasai 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Siragadikka Aasai 05-12-2026 | Episode 1196 | Vijay Tv Serial",
         "id": 6357,
         "recent_episodes": [
           {
@@ -1352,8 +1352,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Suttum Vizhi Sudare 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Suttum Vizhi Sudare 05-12-2026 | Episode 280 | Vijay Tv Serial",
         "id": 6754,
         "recent_episodes": [
           {
@@ -1416,7 +1416,7 @@
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1485,8 +1485,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Thendrale Mella Pesu 04-12-2026 | Vijay TV Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Thendrale Mella Pesu 05-12-2026 | Episode 443 | Vijay Tv Serial",
         "id": 6716,
         "recent_episodes": [
           {
@@ -1546,7 +1546,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1605,7 +1605,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 115,
+        "count": 114,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1664,7 +1664,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1772,7 +1772,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1831,7 +1831,7 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 173,
+        "count": 172,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1895,7 +1895,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1954,7 +1954,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 131,
+        "count": 129,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2013,7 +2013,7 @@
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2062,7 +2062,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2121,7 +2121,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 99,
+        "count": 98,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2170,7 +2170,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2229,8 +2229,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "04-12-2026",
-        "latest_title": "Varisu 04-12-2026 | Zee Tamil Serial",
+        "latest_date": "05-12-2026",
+        "latest_title": "Varisu 05-12-2026 | Episode 451 | Zee Tamil Serial",
         "id": 6720,
         "recent_episodes": [
           {
