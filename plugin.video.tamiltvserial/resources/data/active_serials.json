@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:43:01.184158Z",
+  "updated": "2026-12-06T07:50:18.514453Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -60,7 +60,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -237,7 +237,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -350,7 +350,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -473,8 +473,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "05-12-2026",
-        "latest_title": "Marumagal 05-12-2026 | Sun TV Serial",
+        "latest_date": "06-12-2026",
+        "latest_title": "Marumagal 06-12-2026 | Episode 771 | Sun Tv Serial",
         "search_query": "Marumagal",
         "channel_id": 5,
         "recent_episodes": [
@@ -518,7 +518,7 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -567,7 +567,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -685,7 +685,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -739,7 +739,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -869,7 +869,7 @@
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -928,7 +928,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -992,7 +992,7 @@
       {
         "name": "Kadhal Kadhal Kadhal",
         "folder": "kadhal-kadhal-kadhal",
-        "count": 103,
+        "count": 102,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1056,7 +1056,7 @@
       {
         "name": "Kanmani Anbudan",
         "folder": "kanmani-anbudan",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1120,7 +1120,7 @@
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1332,7 +1332,7 @@
       {
         "name": "Suttum Vizhi Sudare",
         "folder": "suttum-vizhi-sudare",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1396,7 +1396,7 @@
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 93,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1460,7 +1460,7 @@
       {
         "name": "Thendrale Mella Pesu",
         "folder": "thendrale-mella-pesu",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1526,7 +1526,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1585,7 +1585,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 115,
+        "count": 114,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1644,7 +1644,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 97,
+        "count": 96,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1752,7 +1752,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1811,7 +1811,7 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 174,
+        "count": 173,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1870,7 +1870,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1929,7 +1929,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 130,
+        "count": 128,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1988,7 +1988,7 @@
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 93,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2037,7 +2037,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2096,7 +2096,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2145,7 +2145,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2194,7 +2194,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
