@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:25:07.121752Z",
+  "updated": "2026-12-12T09:46:29.743795Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -11,15 +11,20 @@
       {
         "name": "Abirami",
         "folder": "abirami",
-        "count": 63,
+        "count": 64,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Abirami 11-12-2026 | Episode 63 | Sun Tv Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Abirami 12-12-2026 | Sun TV Serial",
         "id": 6802,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Abirami 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/abirami-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Abirami 10-12-2026 | Sun TV Serial",
@@ -49,18 +54,13 @@
             "date": "03-12-2026",
             "title": "Abirami 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/abirami-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Abirami 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/abirami-02-12-2026-sun-tv-serial/"
           }
         ]
       },
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -103,11 +103,6 @@
             "date": "03-12-2026",
             "title": "Annam 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/annam-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Annam 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/annam-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -119,10 +114,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Bhairavi 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Bhairavi 12-12-2026 | Sun TV Serial",
         "id": 6820,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Bhairavi 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/bhairavi-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Bhairavi 11-12-2026 | Sun TV Serial",
@@ -178,10 +178,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Ethir Neechal 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Ethir Neechal 12-12-2026 | Sun TV Serial",
         "id": 6344,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Ethir Neechal 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/ethir-neechal-thodargirathu-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Ethir Neechal 11-12-2026 | Sun TV Serial",
@@ -226,11 +231,6 @@
             "date": "03-12-2026",
             "title": "Ethir Neechal 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/ethir-neechal-thodargirathu-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Ethir Neechal 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/ethir-neechal-thodargirathu-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -242,10 +242,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Iru Malargal 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Iru Malargal 12-12-2026 | Sun TV Serial",
         "id": 6756,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Iru Malargal 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/iru-malargal-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Iru Malargal 11-12-2026 | Sun TV Serial",
@@ -285,26 +290,26 @@
             "date": "03-12-2026",
             "title": "Iru Malargal 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/iru-malargal-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Iru Malargal 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/iru-malargal-02-12-2026-sun-tv-serial/"
           }
         ]
       },
       {
         "name": "Kurinji",
         "folder": "kurinji",
-        "count": 63,
+        "count": 64,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Kurinji 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Kurinji 12-12-2026 | Sun TV Serial",
         "id": 6801,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Kurinji 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/kurinji-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Kurinji 11-12-2026 | Sun TV Serial",
@@ -344,26 +349,26 @@
             "date": "03-12-2026",
             "title": "Kurinji 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/kurinji-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Kurinji 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/kurinji-02-12-2026-sun-tv-serial/"
           }
         ]
       },
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Lakshmi 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Lakshmi 12-12-2026 | Sun TV Serial",
         "id": 6438,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Lakshmi 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/lakshmi-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Lakshmi 11-12-2026 | Sun TV Serial",
@@ -398,11 +403,6 @@
             "date": "03-12-2026",
             "title": "Lakshmi 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/lakshmi-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Lakshmi 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/lakshmi-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -414,10 +414,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Malli 11-12-2026 | Episode 945 | Sun Tv Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Malli 12-12-2026 | Sun TV Serial",
         "id": 6620,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Malli 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/malli-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Malli 10-12-2026 | Sun TV Serial",
@@ -452,11 +457,6 @@
             "date": "03-12-2026",
             "title": "Malli 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/malli-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Malli 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/malli-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -468,11 +468,16 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Marumagal 11-12-2026 | Episode 774 | Sun Tv Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Marumagal 12-12-2026 | Sun TV Serial",
         "search_query": "Marumagal",
         "channel_id": 5,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Marumagal 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/marumagal-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Marumagal 10-12-2026 | Sun TV Serial",
@@ -502,11 +507,6 @@
             "date": "03-12-2026",
             "title": "Marumagal 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/marumagal-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Marumagal 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/marumagal-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -518,10 +518,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "10-12-2026",
-        "latest_title": "Moondru Mudichu 10-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Moondru Mudichu 12-12-2026 | Sun TV Serial",
         "id": 6663,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Moondru Mudichu 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/moondru-mudichu-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Moondru Mudichu 10-12-2026 | Sun TV Serial",
@@ -546,11 +551,6 @@
             "date": "02-12-2026",
             "title": "Moondru Mudichu 02-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/moondru-mudichu-02-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "01-12-2026",
-            "title": "Moondru Mudichu 01-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/moondru-mudichu-01-12-2026-sun-tv-serials/"
           }
         ]
       },
@@ -562,10 +562,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Poongodi 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Poongodi 12-12-2026 | Sun TV Serial",
         "id": 6700,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Poongodi 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/poongodi-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Poongodi 11-12-2026 | Sun TV Serial",
@@ -605,11 +610,6 @@
             "date": "03-12-2026",
             "title": "Poongodi 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/poongodi-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Poongodi 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/poongodi-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -621,10 +621,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Singappenne 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Singappenne 12-12-2026 | Sun TV Serial",
         "id": 6340,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Singappenne 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/singappenne-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Singappenne 11-12-2026 | Sun TV Serial",
@@ -669,11 +674,6 @@
             "date": "03-12-2026",
             "title": "Singappenne 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/singappenne-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Singappenne 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/singappenne-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -685,10 +685,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Siragugal 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Siragugal 12-12-2026 | Sun TV Serial",
         "id": 6775,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Siragugal 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/siragugal-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Siragugal 11-12-2026 | Sun TV Serial",
@@ -728,11 +733,6 @@
             "date": "03-12-2026",
             "title": "Siragugal 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/siragugal-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Siragugal 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/siragugal-02-12-2026-sun-tv-serial/"
           }
         ]
       },
@@ -744,10 +744,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Thulasi 11-12-2026 | Sun TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Thulasi 12-12-2026 | Sun TV Serial",
         "id": 6764,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Thulasi 12-12-2026 | Sun TV Serial",
+            "page": "https://tamildhol.my/thulasi-12-12-2026-sun-tv-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Thulasi 11-12-2026 | Sun TV Serial",
@@ -787,11 +792,6 @@
             "date": "03-12-2026",
             "title": "Thulasi 03-12-2026 | Sun TV Serial",
             "page": "https://tamildhol.my/thulasi-03-12-2026-sun-tv-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Thulasi 02-12-2026 | Sun TV Serial",
-            "page": "https://tamildhol.my/thulasi-02-12-2026-sun-tv-serial/"
           }
         ]
       }
@@ -805,8 +805,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Ayyanar Thunai 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Ayyanar Thunai 12-12-2026 | Episode 598 | Vijay Tv Serial",
         "id": 6698,
         "recent_episodes": [
           {
@@ -869,7 +869,7 @@
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -933,7 +933,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 96,
+        "count": 95,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1002,8 +1002,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Kadhal Kadhal Kadhal 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Kadhal Kadhal Kadhal 12-12-2026 | Episode 125 | Vijay Tv Serial",
         "id": 6773,
         "recent_episodes": [
           {
@@ -1061,8 +1061,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Kanmani Anbudan 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Kanmani Anbudan 12-12-2026 | Episode 681 | Vijay Tv Serial",
         "id": 6670,
         "recent_episodes": [
           {
@@ -1120,7 +1120,7 @@
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1189,8 +1189,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Pandian Stores 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Pandian Stores 12-12-2026 | Episode 975 | Vijay Tv Serial",
         "id": 6359,
         "recent_episodes": [
           {
@@ -1263,8 +1263,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Siragadikka Aasai 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Siragadikka Aasai 12-12-2026 | Episode 1203 | Vijay Tv Serial",
         "id": 6357,
         "recent_episodes": [
           {
@@ -1332,8 +1332,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Suttum Vizhi Sudare 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Suttum Vizhi Sudare 12-12-2026 | Episode 286 | Vijay Tv Serial",
         "id": 6754,
         "recent_episodes": [
           {
@@ -1391,7 +1391,7 @@
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1460,8 +1460,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Thendrale Mella Pesu 11-12-2026 | Vijay TV Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Thendrale Mella Pesu 12-12-2026 | Episode 449 | Vijay Tv Serial",
         "id": 6716,
         "recent_episodes": [
           {
@@ -1526,10 +1526,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Annamalai Kudumbam 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Annamalai Kudumbam 12-12-2026 | Zee Tamil Serial",
         "id": 6751,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Annamalai Kudumbam 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/annamalai-kudumbam-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Annamalai Kudumbam 11-12-2026 | Zee Tamil Serial",
@@ -1569,26 +1574,26 @@
             "date": "03-12-2026",
             "title": "Annamalai Kudumbam 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/annamalai-kudumbam-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Annamalai Kudumbam 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/annamalai-kudumbam-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Ayali 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Ayali 12-12-2026 | Zee Tamil Serial",
         "id": 6715,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Ayali 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/ayali-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Ayali 11-12-2026 | Zee Tamil Serial",
@@ -1633,18 +1638,13 @@
             "date": "02-12-2026",
             "title": "Ayali 02-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/ayali-02-12-2026-zee-tamil-serials/"
-          },
-          {
-            "date": "01-12-2026",
-            "title": "Ayali 01-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/ayali-01-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1703,10 +1703,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Enna Solla Pogirai 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Enna Solla Pogirai 12-12-2026 | Zee Tamil Serial",
         "id": 6799,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Enna Solla Pogirai 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/enna-solla-pogirai-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Enna Solla Pogirai 11-12-2026 | Zee Tamil Serial",
@@ -1746,11 +1751,6 @@
             "date": "03-12-2026",
             "title": "Enna Solla Pogirai 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/enna-solla-pogirai-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Enna Solla Pogirai 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/enna-solla-pogirai-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
@@ -1762,10 +1762,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Idhayam 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Idhayam 12-12-2026 | Zee Tamil Serial",
         "id": 6378,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Idhayam 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/idhayam-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Idhayam 11-12-2026 | Zee Tamil Serial",
@@ -1805,26 +1810,26 @@
             "date": "03-12-2026",
             "title": "Idhayam 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/idhayam-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Idhayam 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/idhayam-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 180,
+        "count": 179,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Karthigai Deepam 11-12-2026 | Episode 1461 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Karthigai Deepam 12-12-2026 | Zee Tamil Serial",
         "id": 6372,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Karthigai Deepam 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/karthigai-deepam-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Karthigai Deepam 10-12-2026 | Zee Tamil Serial",
@@ -1864,26 +1869,26 @@
             "date": "02-12-2026",
             "title": "Karthigai Deepam 02-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/karthigai-deepam-02-12-2026-zee-tamil-serials/"
-          },
-          {
-            "date": "01-12-2026",
-            "title": "Karthigai Deepam 01-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/karthigai-deepam-01-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Paarijatham 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Paarijatham 12-12-2026 | Zee Tamil Serial",
         "id": 6732,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Paarijatham 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/paarijatham-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Paarijatham 11-12-2026 | Zee Tamil Serial",
@@ -1934,15 +1939,20 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 125,
+        "count": 124,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Salangai Oli 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Salangai Oli 12-12-2026 | Zee Tamil Serial",
         "id": 6737,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Salangai Oli 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/salangai-oli-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Salangai Oli 11-12-2026 | Zee Tamil Serial",
@@ -1982,18 +1992,13 @@
             "date": "03-12-2026",
             "title": "Salangai Oli 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/salangai-oli-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Salangai Oli 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/salangai-oli-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2027,15 +2032,20 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Sandhya Raagam 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Sandhya Raagam 12-12-2026 | Zee Tamil Serial",
         "id": 6379,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Sandhya Raagam 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/sandhya-raagam-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Sandhya Raagam 11-12-2026 | Zee Tamil Serial",
@@ -2075,18 +2085,13 @@
             "date": "03-12-2026",
             "title": "Sandhya Raagam 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/sandhya-raagam-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Sandhya Raagam 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/sandhya-raagam-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 99,
+        "count": 98,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2134,11 +2139,6 @@
             "date": "02-12-2026",
             "title": "Thirumangalyam 02-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/thirumangalyam-02-12-2026-zee-tamil-serials/"
-          },
-          {
-            "date": "01-12-2026",
-            "title": "Thirumangalyam 01-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/thirumangalyam-01-12-2026-zee-tamil-serials/"
           }
         ]
       },
@@ -2150,10 +2150,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "10-12-2026",
-        "latest_title": "Vaagai Sooda Vaa 10-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Vaagai Sooda Vaa 12-12-2026 | Zee Tamil Serial",
         "id": 6760,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Vaagai Sooda Vaa 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/vaagai-sooda-vaa-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "10-12-2026",
             "title": "Vaagai Sooda Vaa 10-12-2026 | Zee Tamil Serial",
@@ -2178,11 +2183,6 @@
             "date": "04-12-2026",
             "title": "Vaagai Sooda Vaa 04-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/vaagai-sooda-vaa-04-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Vaagai Sooda Vaa 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/vaagai-sooda-vaa-02-12-2026-zee-tamil-serial/"
           }
         ]
       },
@@ -2194,10 +2194,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Varisu 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Varisu 12-12-2026 | Zee Tamil Serial",
         "id": 6720,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Varisu 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/varisu-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Varisu 11-12-2026 | Zee Tamil Serial",
@@ -2237,11 +2242,6 @@
             "date": "03-12-2026",
             "title": "Varisu 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/varisu-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Varisu 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/varisu-02-12-2026-zee-tamil-serials/"
           }
         ]
       },
@@ -2253,10 +2253,15 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "11-12-2026",
-        "latest_title": "Vasudha 11-12-2026 | Zee Tamil Serial",
+        "latest_date": "12-12-2026",
+        "latest_title": "Vasudha 12-12-2026 | Zee Tamil Serial",
         "id": 6800,
         "recent_episodes": [
+          {
+            "date": "12-12-2026",
+            "title": "Vasudha 12-12-2026 | Zee Tamil Serial",
+            "page": "https://tamildhol.my/vasudha-12-12-2026-zee-tamil-serial/"
+          },
           {
             "date": "11-12-2026",
             "title": "Vasudha 11-12-2026 | Zee Tamil Serial",
@@ -2296,11 +2301,6 @@
             "date": "03-12-2026",
             "title": "Vasudha 03-12-2026 | Zee Tamil Serial",
             "page": "https://tamildhol.my/vasudha-03-12-2026-zee-tamil-serial/"
-          },
-          {
-            "date": "02-12-2026",
-            "title": "Vasudha 02-12-2026 | Zee Tamil Serial",
-            "page": "https://tamildhol.my/vasudha-02-12-2026-zee-tamil-serials/"
           }
         ]
       }
