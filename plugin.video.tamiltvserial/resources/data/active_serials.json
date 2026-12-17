@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:08:54.477276Z",
+  "updated": "2026-12-17T13:29:13.204588Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -11,7 +11,7 @@
       {
         "name": "Abirami",
         "folder": "abirami",
-        "count": 67,
+        "count": 68,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -173,7 +173,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 126,
+        "count": 127,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -232,7 +232,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 106,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -291,7 +291,7 @@
       {
         "name": "Kurinji",
         "folder": "kurinji",
-        "count": 67,
+        "count": 68,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -350,7 +350,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 106,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -404,7 +404,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 130,
+        "count": 131,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -562,7 +562,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 107,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -621,7 +621,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 123,
+        "count": 124,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -680,7 +680,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 107,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -734,7 +734,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 107,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1506,7 +1506,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 108,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1668,7 +1668,7 @@
       {
         "name": "Enna Solla Pogirai",
         "folder": "enna-solla-pogirai",
-        "count": 134,
+        "count": 136,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1727,7 +1727,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 112,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1840,7 +1840,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 113,
+        "count": 114,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1899,7 +1899,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 122,
+        "count": 123,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1997,7 +1997,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 108,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2169,7 +2169,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 113,
+        "count": 114,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2223,7 +2223,7 @@
       {
         "name": "Vasudha",
         "folder": "vasudha",
-        "count": 133,
+        "count": 135,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2318,12 +2318,12 @@
       {
         "name": "Veera Mahabaratham - Athyayam Ondru",
         "folder": "veera-mahabaratham-athyayam-ondru",
-        "count": 131,
+        "count": 132,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "16-12-2026",
-        "latest_title": "Veera Mahabaratham – Athyayam Ondru 16-12-2026 | Episode 132 | Sony Vizha Tv Serial",
+        "latest_date": "17-12-2026",
+        "latest_title": "Veera Mahabaratham – Athyayam Ondru 17-12-2026 | Episode 133 | Sony Vizha Tv Serial",
         "id": 6817
       }
     ]
