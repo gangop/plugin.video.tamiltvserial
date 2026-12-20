@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:19:36.848930Z",
+  "updated": "2026-12-20T12:38:43.699349Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -168,7 +168,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 126,
+        "count": 127,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -399,7 +399,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 130,
+        "count": 131,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -616,7 +616,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 123,
+        "count": 124,
         "sources": [
           "tamildhol",
           "tamiltvserial"
