@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:46:53.488729Z",
+  "updated": "2026-12-21T05:55:23.002666Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -60,7 +60,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -168,7 +168,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 127,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -237,7 +237,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -345,7 +345,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -399,7 +399,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 131,
+        "count": 129,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -508,7 +508,7 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -562,7 +562,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -616,7 +616,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 124,
+        "count": 122,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -680,7 +680,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -729,7 +729,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 108,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -790,8 +790,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "20-12-2026",
-        "latest_title": "Ayyanar Thunai 20-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Ayyanar Thunai 21-12-2026 | Episode 606 | Vijay Tv Serial",
         "id": 6698,
         "recent_episodes": [
           {
@@ -864,8 +864,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "18-12-2026",
-        "latest_title": "Azhagae Azhagu 18-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Azhagae Azhagu 21-12-2026 | Episode 238 | Vijay Tv Serial",
         "id": 6758,
         "recent_episodes": [
           {
@@ -923,8 +923,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "18-12-2026",
-        "latest_title": "Chinna Marumagal 18-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Chinna Marumagal 21-12-2026 | Episode 771 | Vijay Tv Serial",
         "id": 6353,
         "recent_episodes": [
           {
@@ -982,8 +982,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "19-12-2026",
-        "latest_title": "Kadhal Kadhal Kadhal 19-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Kadhal Kadhal Kadhal 21-12-2026 | Episode 132 | Vijay Tv Serial",
         "id": 6773,
         "recent_episodes": [
           {
@@ -1046,8 +1046,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "19-12-2026",
-        "latest_title": "Kanmani Anbudan 19-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Kanmani Anbudan 21-12-2026 | Episode 688 | Vijay Tv Serial",
         "id": 6670,
         "recent_episodes": [
           {
@@ -1103,6 +1103,18 @@
         ]
       },
       {
+        "name": "Middle Class Maaran",
+        "folder": "middle-class-maaran",
+        "count": 0,
+        "sources": [
+          "tamiltvserial"
+        ],
+        "latest_date": "21-12-2026",
+        "latest_title": "Middle Class Maaran 21-12-2026 | Episode 1 | Vijay Tv Serial",
+        "search_query": "Middle Class Maaran",
+        "channel_id": 3
+      },
+      {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
         "count": 93,
@@ -1110,8 +1122,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "18-12-2026",
-        "latest_title": "Onna Irukka Kaththukanum 18-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Onna Irukka Kaththukanum 21-12-2026 | Episode 126 | Vijay Tv Serial",
         "id": 6768,
         "recent_episodes": [
           {
@@ -1169,8 +1181,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "20-12-2026",
-        "latest_title": "Pandian Stores 20-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Pandian Stores 21-12-2026 | Episode 983 | Vijay Tv Serial",
         "id": 6359,
         "recent_episodes": [
           {
@@ -1243,8 +1255,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "20-12-2026",
-        "latest_title": "Siragadikka Aasai 20-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Siragadikka Aasai 21-12-2026 | Episode 1211 | Vijay Tv Serial",
         "id": 6357,
         "recent_episodes": [
           {
@@ -1322,8 +1334,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "19-12-2026",
-        "latest_title": "Suttum Vizhi Sudare 19-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Suttum Vizhi Sudare 21-12-2026 | Episode 293 | Vijay Tv Serial",
         "id": 6754,
         "recent_episodes": [
           {
@@ -1386,8 +1398,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "18-12-2026",
-        "latest_title": "Thaai Maaman 18-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Thaai Maaman 21-12-2026 | Episode 171 | Vijay TV Serial",
         "id": 6763,
         "recent_episodes": [
           {
@@ -1445,8 +1457,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "19-12-2026",
-        "latest_title": "Thendrale Mella Pesu 19-12-2026 | Vijay TV Serial",
+        "latest_date": "21-12-2026",
+        "latest_title": "Thendrale Mella Pesu 21-12-2026 | Episode 456 | Vijay Tv Serial",
         "id": 6716,
         "recent_episodes": [
           {
@@ -1506,7 +1518,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1565,7 +1577,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1614,7 +1626,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 97,
+        "count": 96,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1727,7 +1739,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1781,7 +1793,7 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 187,
+        "count": 186,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1830,7 +1842,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1884,7 +1896,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 123,
+        "count": 122,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1943,7 +1955,7 @@
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 93,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1987,7 +1999,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2041,7 +2053,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2085,7 +2097,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2144,7 +2156,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
