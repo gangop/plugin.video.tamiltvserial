@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:22:33.961206Z",
+  "updated": "2026-12-22T23:19:44.618127Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -109,13 +109,13 @@
       {
         "name": "Bhairavi",
         "folder": "bhairavi",
-        "count": 49,
+        "count": 50,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Bhairavi 21-12-2026 | Episode 49 | Sun TV Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Bhairavi 22-12-2026 | Episode 50 | Sun TV Serial",
         "id": 6820,
         "recent_episodes": [
           {
@@ -168,7 +168,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 126,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -399,7 +399,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 130,
+        "count": 129,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -508,13 +508,13 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Moondru Mudichu 21-12-2026 | Episode 722 | Sun Tv Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Moondru Mudichu 22-12-2026 | Episode 723 | Sun Tv Serial",
         "id": 6663,
         "recent_episodes": [
           {
@@ -562,7 +562,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -616,7 +616,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 123,
+        "count": 122,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -785,7 +785,7 @@
       {
         "name": "Ayyanar Thunai",
         "folder": "ayyanar-thunai",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -859,7 +859,7 @@
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 93,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -918,7 +918,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -977,7 +977,7 @@
       {
         "name": "Kadhal Kadhal Kadhal",
         "folder": "kadhal-kadhal-kadhal",
-        "count": 104,
+        "count": 103,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1041,7 +1041,7 @@
       {
         "name": "Kanmani Anbudan",
         "folder": "kanmani-anbudan",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1117,7 +1117,7 @@
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 93,
+        "count": 92,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1176,7 +1176,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1250,7 +1250,7 @@
       {
         "name": "Siragadikka Aasai",
         "folder": "siragadikka-aasai",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1329,7 +1329,7 @@
       {
         "name": "Suttum Vizhi Sudare",
         "folder": "suttum-vizhi-sudare",
-        "count": 108,
+        "count": 107,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1393,7 +1393,7 @@
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 92,
+        "count": 91,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1452,7 +1452,7 @@
       {
         "name": "Thendrale Mella Pesu",
         "folder": "thendrale-mella-pesu",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1518,7 +1518,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1582,8 +1582,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Ayali 21-12-2026 | Episode 486 | Zee Tamil Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Ayali 22-12-2026 | Episode 487 | Zee Tamil Serial",
         "id": 6715,
         "recent_episodes": [
           {
@@ -1626,7 +1626,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 97,
+        "count": 96,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1739,7 +1739,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1793,13 +1793,13 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 187,
+        "count": 188,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Karthigai Deepam 21-12-2026 | Episode 1477 | Zee Tamil Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Karthigai Deepam 22-12-2026 | Episode 1479 | Zee Tamil Serial",
         "id": 6372,
         "recent_episodes": [
           {
@@ -1842,7 +1842,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 112,
+        "count": 111,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1896,7 +1896,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 122,
+        "count": 120,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1960,8 +1960,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Samanthi 21-12-2026 | Episode 116 | Zee Tamil Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Samanthi 22-12-2026 | Episode 117 | Zee Tamil Serial",
         "id": 6792,
         "recent_episodes": [
           {
@@ -1999,7 +1999,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2053,7 +2053,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2102,8 +2102,8 @@
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Vaagai Sooda Vaa 21-12-2026 | Episode 289 | Zee Tamil Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Vaagai Sooda Vaa 22-12-2026 | Episode 290 | Zee Tamil Serial",
         "id": 6760,
         "recent_episodes": [
           {
@@ -2156,7 +2156,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2297,8 +2297,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "21-12-2026",
-        "latest_title": "Notebook 90s – Kadhal Flashback 21-12-2026 | Episode 21 | Sony Vizha Tv Serial",
+        "latest_date": "22-12-2026",
+        "latest_title": "Notebook 90s – Kadhal Flashback 22-12-2026 | Episode 22 | Sony Vizha Tv Serial",
         "search_query": "Notebook 90s – Kadhal Flashback",
         "channel_id": 6811
       },
