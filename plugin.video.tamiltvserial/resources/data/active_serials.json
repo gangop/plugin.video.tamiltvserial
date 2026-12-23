@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:05:19.385035Z",
+  "updated": "2026-12-23T23:15:48.361390Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -60,13 +60,13 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 111,
+        "count": 112,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "22-12-2026",
-        "latest_title": "Annam 22-12-2026 | Episode 635 | Sun Tv Serial",
+        "latest_date": "23-12-2026",
+        "latest_title": "Annam 23-12-2026 | Episode 636 | Sun Tv Serial",
         "id": 6692,
         "recent_episodes": [
           {
@@ -109,13 +109,13 @@
       {
         "name": "Bhairavi",
         "folder": "bhairavi",
-        "count": 50,
+        "count": 51,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "22-12-2026",
-        "latest_title": "Bhairavi 22-12-2026 | Episode 50 | Sun TV Serial",
+        "latest_date": "23-12-2026",
+        "latest_title": "Bhairavi 23-12-2026 | Episode 51 | Sun TV Serial",
         "id": 6820,
         "recent_episodes": [
           {
@@ -168,7 +168,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 126,
+        "count": 125,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -399,7 +399,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 130,
+        "count": 129,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -508,13 +508,13 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 110,
+        "count": 111,
         "sources": [
           "tamildhol",
           "tamiltvserial"
         ],
-        "latest_date": "22-12-2026",
-        "latest_title": "Moondru Mudichu 22-12-2026 | Episode 723 | Sun Tv Serial",
+        "latest_date": "23-12-2026",
+        "latest_title": "Moondru Mudichu 23-12-2026 | Episode 724 | Sun Tv Serial",
         "id": 6663,
         "recent_episodes": [
           {
@@ -785,7 +785,7 @@
       {
         "name": "Ayyanar Thunai",
         "folder": "ayyanar-thunai",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1176,7 +1176,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1250,7 +1250,7 @@
       {
         "name": "Siragadikka Aasai",
         "folder": "siragadikka-aasai",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -1999,7 +1999,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamildhol",
           "tamiltvserial"
@@ -2282,12 +2282,12 @@
       {
         "name": "Madam Police – Naanga Irukka Bayamen",
         "folder": "madam-police-naanga-irukka-bayamen",
-        "count": 7,
+        "count": 8,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "22-12-2026",
-        "latest_title": "Madam Police 22-12-2026 | Episode 7 | Sony Vizha Tv Serial",
+        "latest_date": "23-12-2026",
+        "latest_title": "Madam Police 23-12-2026 | Episode 8 | Sony Vizha Tv Serial",
         "id": 6826
       },
       {
@@ -2297,8 +2297,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "22-12-2026",
-        "latest_title": "Notebook 90s – Kadhal Flashback 22-12-2026 | Episode 22 | Sony Vizha Tv Serial",
+        "latest_date": "23-12-2026",
+        "latest_title": "Notebook 90s – Kadhal Flashback 23-12-2026 | Episode 23 | Sony Vizha Tv Serial",
         "search_query": "Notebook 90s – Kadhal Flashback",
         "channel_id": 6811
       },
