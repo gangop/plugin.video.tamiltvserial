@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:51:10.495819Z",
+  "updated": "2026-12-26T06:15:50.511052Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -22,7 +22,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 114,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -44,7 +44,7 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 126,
+        "count": 125,
         "sources": [
           "tamiltvserial"
         ],
@@ -55,7 +55,7 @@
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -77,7 +77,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -88,7 +88,7 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 130,
+        "count": 129,
         "sources": [
           "tamiltvserial"
         ],
@@ -111,7 +111,7 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -122,7 +122,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamiltvserial"
         ],
@@ -133,7 +133,7 @@
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 124,
+        "count": 123,
         "sources": [
           "tamiltvserial"
         ],
@@ -144,7 +144,7 @@
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 111,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -155,7 +155,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamiltvserial"
         ],
@@ -172,14 +172,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Ayyanar Thunai 25-12-2026 | Episode 610 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Ayyanar Thunai 26-12-2026 | Episode 611 | Vijay Tv Serial",
         "id": 6698
       },
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamiltvserial"
         ],
@@ -190,7 +190,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 96,
+        "count": 95,
         "sources": [
           "tamiltvserial"
         ],
@@ -205,8 +205,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Kadhal Kadhal Kadhal 25-12-2026 | Episode 136 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Kadhal Kadhal Kadhal 26-12-2026 | Episode 137 | Vijay Tv Serial",
         "id": 6773
       },
       {
@@ -216,8 +216,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Kanmani Anbudan 25-12-2026 | Episode 692 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Kanmani Anbudan 26-12-2026 | Episode 693 | Vijay Tv Serial",
         "id": 6670
       },
       {
@@ -227,15 +227,15 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Middle Class Maaran 25-12-2026 | Episode 5 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Middle Class Maaran 26-12-2026 | Episode 6 | Vijay Tv Serial",
         "search_query": "Middle Class Maaran",
         "channel_id": 3
       },
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamiltvserial"
         ],
@@ -246,7 +246,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 127,
+        "count": 126,
         "sources": [
           "tamiltvserial"
         ],
@@ -261,8 +261,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Siragadikka Aasai 25-12-2026 | Episode 1215 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Siragadikka Aasai 26-12-2026 | Episode 1216 | Vijay Tv Serial",
         "id": 6357
       },
       {
@@ -272,14 +272,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Suttum Vizhi Sudare 25-12-2026 | Episode 297 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Suttum Vizhi Sudare 26-12-2026 | Episode 298 | Vijay Tv Serial",
         "id": 6754
       },
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamiltvserial"
         ],
@@ -294,8 +294,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Thendrale Mella Pesu 25-12-2026 | Episode 460 | Vijay Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Thendrale Mella Pesu 26-12-2026 | Episode 461 | Vijay Tv Serial",
         "id": 6716
       }
     ],
@@ -303,7 +303,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 111,
+        "count": 110,
         "sources": [
           "tamiltvserial"
         ],
@@ -314,7 +314,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -325,7 +325,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 99,
+        "count": 98,
         "sources": [
           "tamiltvserial"
         ],
@@ -347,7 +347,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 115,
+        "count": 114,
         "sources": [
           "tamiltvserial"
         ],
@@ -358,18 +358,18 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 190,
+        "count": 192,
         "sources": [
           "tamiltvserial"
         ],
         "latest_date": "25-12-2026",
-        "latest_title": "Karthigai Deepam 25-12-2026 | Episode 1485 | Zee Tamil Serial",
+        "latest_title": "Karthigai Deepam 25-12-2026 | Episode 1481 | Zee Tamil Serial",
         "id": 6372
       },
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 114,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
@@ -380,7 +380,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 123,
+        "count": 121,
         "sources": [
           "tamiltvserial"
         ],
@@ -391,7 +391,7 @@
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamiltvserial"
         ],
@@ -402,7 +402,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -413,7 +413,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 100,
+        "count": 99,
         "sources": [
           "tamiltvserial"
         ],
@@ -424,7 +424,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 112,
+        "count": 111,
         "sources": [
           "tamiltvserial"
         ],
@@ -435,7 +435,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 115,
+        "count": 114,
         "sources": [
           "tamiltvserial"
         ],
