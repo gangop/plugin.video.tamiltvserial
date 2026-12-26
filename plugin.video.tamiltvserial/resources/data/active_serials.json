@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:15:50.511052Z",
+  "updated": "2026-12-26T13:28:17.283105Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -11,23 +11,23 @@
       {
         "name": "Abirami",
         "folder": "abirami",
-        "count": 75,
+        "count": 76,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Abirami 25-12-2026 | Episode 75 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Abirami 26-12-2026 | Episode 76 | Sun Tv Serial",
         "id": 6802
       },
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 112,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Annam 25-12-2026 | Episode 638 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Annam 26-12-2026 | Episode 639 | Sun Tv Serial",
         "id": 6692
       },
       {
@@ -44,56 +44,56 @@
       {
         "name": "Ethir Neechal",
         "folder": "ethirneechal",
-        "count": 125,
+        "count": 126,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Ethir Neechal 25-12-2026 | Episode 719 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Ethir Neechal 26-12-2026 | Episode 720 | Sun Tv Serial",
         "id": 6344
       },
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Iru Malargal 25-12-2026 | Episode 288 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Iru Malargal 26-12-2026 | Episode 289 | Sun Tv Serial",
         "id": 6756
       },
       {
         "name": "Kurinji",
         "folder": "kurinji",
-        "count": 75,
+        "count": 76,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Kurinji 25-12-2026 | Episode 75 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Kurinji 26-12-2026 | Episode 76 | Sun Tv Serial",
         "id": 6801
       },
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Lakshmi 25-12-2026 | Episode 830 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Lakshmi 26-12-2026 | Episode 831 | Sun Tv Serial",
         "id": 6438
       },
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 129,
+        "count": 130,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Malli 25-12-2026 | Episode 959 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Malli 26-12-2026 | Episode 960 | Sun Tv Serial",
         "id": 6620
       },
       {
@@ -103,8 +103,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Marumagal 25-12-2026 | Episode 786 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Marumagal 26-12-2026 | Episode 787 | Sun Tv Serial",
         "search_query": "Marumagal",
         "channel_id": 5
       },
@@ -122,45 +122,45 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 108,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Poongodi 25-12-2026 | Episode 571 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Poongodi 26-12-2026 | Episode 573 | Sun Tv Serial",
         "id": 6700
       },
       {
         "name": "Singappenne",
         "folder": "singappenne",
-        "count": 123,
+        "count": 124,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Singappenne 25-12-2026 | Episode 1034 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Singappenne 26-12-2026 | Episode 1035 | Sun Tv Serial",
         "id": 6340
       },
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Siragugal 25-12-2026 | Episode 133 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Siragugal 26-12-2026 | Episode 134 | Sun Tv Serial",
         "id": 6775
       },
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 108,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Thulasi 25-12-2026 | Episode 192 | Sun Tv Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Thulasi 26-12-2026 | Episode 194 | Sun Tv Serial",
         "id": 6764
       }
     ],
@@ -303,12 +303,12 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 110,
+        "count": 111,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Annamalai Kudumbam 25-12-2026 | Episode 339 | Zee Tamil TV Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Annamalai Kudumbam 26-12-2026 | Episode 340 | Zee Tamil TV Serial",
         "id": 6751
       },
       {
@@ -336,23 +336,23 @@
       {
         "name": "Enna Solla Pogirai",
         "folder": "enna-solla-pogirai",
-        "count": 147,
+        "count": 148,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Enna Solla Pogirai 25-12-2026 | Episode 152 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Enna Solla Pogirai 26-12-2026 | Episode 153 | Zee Tamil Serial",
         "id": 6799
       },
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 114,
+        "count": 115,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Idhayam 25-12-2026 | Episode 1190 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Idhayam 26-12-2026 | Episode 1191 | Zee Tamil Serial",
         "id": 6378
       },
       {
@@ -369,23 +369,23 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 113,
+        "count": 114,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Paarijatham 25-12-2026 | Episode 393 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Paarijatham 26-12-2026 | Episode 394 | Zee Tamil Serial",
         "id": 6732
       },
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 121,
+        "count": 122,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Salangai Oli 25-12-2026 | Episode 784 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Salangai Oli 26-12-2026 | Episode 786 | Zee Tamil Serial",
         "id": 6737
       },
       {
@@ -402,12 +402,12 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 109,
+        "count": 110,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Sandhya Raagam 25-12-2026 | Episode 1067 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Sandhya Raagam 26-12-2026 | Episode 1068 | Zee Tamil Serial",
         "id": 6379
       },
       {
@@ -435,23 +435,23 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 114,
+        "count": 115,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Varisu 25-12-2026 | Episode 468 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Varisu 26-12-2026 | Episode 469 | Zee Tamil Serial",
         "id": 6720
       },
       {
         "name": "Vasudha",
         "folder": "vasudha",
-        "count": 147,
+        "count": 149,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "25-12-2026",
-        "latest_title": "Vasudha 25-12-2026 | Episode 154 | Zee Tamil Serial",
+        "latest_date": "26-12-2026",
+        "latest_title": "Vasudha 26-12-2026 | Episode 156 | Zee Tamil Serial",
         "id": 6800
       }
     ],
