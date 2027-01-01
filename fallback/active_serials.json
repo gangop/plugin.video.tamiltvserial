@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:16:45.113975Z",
+  "updated": "2027-01-01T20:05:37.419067Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -22,23 +22,23 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 112,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Annam 31-12-2026 | Episode 643 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Annam 02-01-2027 | Episode 644 | Sun Tv Serial",
         "id": 6692
       },
       {
         "name": "Bhairavi",
         "folder": "bhairavi",
-        "count": 58,
+        "count": 59,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Bhairavi 31-12-2026 | Episode 58 | Sun TV Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Bhairavi 02-01-2027 | Episode 59 | Sun TV Serial",
         "id": 6820
       },
       {
@@ -88,12 +88,12 @@
       {
         "name": "Malli",
         "folder": "malli",
-        "count": 129,
+        "count": 130,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Malli 31-12-2026 | Episode 965 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Malli 02-01-2027 | Episode 966 | Sun Tv Serial",
         "id": 6620
       },
       {
@@ -111,12 +111,12 @@
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 112,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Moondru Mudichu 31-12-2026 | Episode 731 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Moondru Mudichu 02-01-2027 | Episode 732 | Sun Tv Serial",
         "id": 6663
       },
       {
@@ -370,12 +370,12 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 198,
+        "count": 199,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Karthigai Deepam 31-12-2026 | Episode 1495 | Zee Tamil Serial",
+        "latest_date": "01-01-2027",
+        "latest_title": "Karthigai Deepam 01-01-2027 | Episode 1496 | Zee Tamil Serial",
         "id": 6372
       },
       {
@@ -436,12 +436,12 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 112,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Vaagai Sooda Vaa 31-12-2026 | Episode 298 | Zee Tamil Serial",
+        "latest_date": "01-01-2027",
+        "latest_title": "Vaagai Sooda Vaa 01-01-2027 | Episode 299 | Zee Tamil Serial",
         "id": 6760
       },
       {
@@ -482,12 +482,12 @@
       {
         "name": "Madam Police – Naanga Irukka Bayamen",
         "folder": "madam-police-naanga-irukka-bayamen",
-        "count": 14,
+        "count": 15,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Madam Police 31-12-2026 | Episode 14 | Sony Vizha Tv Serial",
+        "latest_date": "01-01-2027",
+        "latest_title": "Madam Police 01-01-2027 | Episode 15 | Sony Vizha Tv Serial",
         "id": 6826
       },
       {
@@ -497,20 +497,20 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Notebook 90s – Kadhal Flashback 31-12-2026 | Episode 29 | Sony Vizha Tv Serial",
+        "latest_date": "01-01-2027",
+        "latest_title": "Notebook 90s – Kadhal Flashback 01-01-2027 | Episode 30 | Sony Vizha Tv Serial",
         "search_query": "Notebook 90s – Kadhal Flashback",
         "channel_id": 6811
       },
       {
         "name": "Veera Mahabaratham - Athyayam Ondru",
         "folder": "veera-mahabaratham-athyayam-ondru",
-        "count": 153,
+        "count": 155,
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "31-12-2026",
-        "latest_title": "Veera Mahabaratham – Athyayam Ondru 31-12-2026 | Episode 154 | Sony Vizha Tv Serial",
+        "latest_date": "01-01-2027",
+        "latest_title": "Veera Mahabaratham – Athyayam Ondru 01-01-2027 | Episode 156 | Sony Vizha Tv Serial",
         "id": 6817
       }
     ]
