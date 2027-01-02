@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:05:37.419067Z",
+  "updated": "2027-01-02T06:48:40.583556Z",
   "sources": [
     "tamildhool",
     "tamiltvserial",
@@ -22,7 +22,7 @@
       {
         "name": "Annam",
         "folder": "annam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -48,14 +48,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Ethir Neechal 01-01-2027 | Episode 726 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Ethir Neechal 02-01-2027 | Episode 727 | Sun Tv Serial",
         "id": 6344
       },
       {
         "name": "Iru Malargal",
         "folder": "iru-malargal",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamiltvserial"
         ],
@@ -77,7 +77,7 @@
       {
         "name": "Lakshmi",
         "folder": "lakshmi",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamiltvserial"
         ],
@@ -93,7 +93,7 @@
           "tamiltvserial"
         ],
         "latest_date": "02-01-2027",
-        "latest_title": "Malli 02-01-2027 | Episode 966 | Sun Tv Serial",
+        "latest_title": "Malli 02-01-2027 | Episode 967 | Sun Tv Serial",
         "id": 6620
       },
       {
@@ -103,15 +103,15 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Marumagal 01-01-2027 | Episode 792 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Marumagal 02-01-2027 | Episode 793 | Sun Tv Serial",
         "search_query": "Marumagal",
         "channel_id": 5
       },
       {
         "name": "Moondru Mudichu",
         "folder": "moondru-mudichu",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -122,7 +122,7 @@
       {
         "name": "Poongodi",
         "folder": "poongodi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamiltvserial"
         ],
@@ -137,14 +137,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Singappenne 01-01-2027 | Episode 1041 | Sun Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Singappenne 02-01-2027 | Episode 1042 | Sun Tv Serial",
         "id": 6340
       },
       {
         "name": "Siragugal",
         "folder": "siragugal",
-        "count": 109,
+        "count": 108,
         "sources": [
           "tamiltvserial"
         ],
@@ -155,7 +155,7 @@
       {
         "name": "Thulasi",
         "folder": "thulasi",
-        "count": 107,
+        "count": 106,
         "sources": [
           "tamiltvserial"
         ],
@@ -172,14 +172,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Ayyanar Thunai 01-01-2027 | Episode 616 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Ayyanar Thunai 02-01-2027 | Episode 617 | Vijay Tv Serial",
         "id": 6698
       },
       {
         "name": "Azhagae Azhagu",
         "folder": "azhagae-azhagu",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamiltvserial"
         ],
@@ -190,7 +190,7 @@
       {
         "name": "Chinna Marumagal",
         "folder": "chinna-marumagal",
-        "count": 96,
+        "count": 95,
         "sources": [
           "tamiltvserial"
         ],
@@ -201,7 +201,7 @@
       {
         "name": "Kadhal Kadhal Kadhal",
         "folder": "kadhal-kadhal-kadhal",
-        "count": 102,
+        "count": 101,
         "sources": [
           "tamiltvserial"
         ],
@@ -216,8 +216,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Kanmani Anbudan 01-01-2027 | Episode 698 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Kanmani Anbudan 02-01-2027 | Episode 699 | Vijay Tv Serial",
         "id": 6670
       },
       {
@@ -227,15 +227,15 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Middle Class Maaran 01-01-2027 | Episode 11 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Middle Class Maaran 02-01-2027 | Episode 12 | Vijay Tv Serial",
         "search_query": "Middle Class Maaran",
         "channel_id": 3
       },
       {
         "name": "Onna Irukka Kaththukanum",
         "folder": "onna-irukka-kaththukanum",
-        "count": 95,
+        "count": 94,
         "sources": [
           "tamiltvserial"
         ],
@@ -246,7 +246,7 @@
       {
         "name": "Pandian Stores",
         "folder": "pandian-stores",
-        "count": 125,
+        "count": 124,
         "sources": [
           "tamiltvserial"
         ],
@@ -273,8 +273,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Siragadikka Aasai 01-01-2027 | Episode 1221 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Siragadikka Aasai 02-01-2027 | Episode 1222 | Vijay Tv Serial",
         "id": 6357
       },
       {
@@ -284,14 +284,14 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Suttum Vizhi Sudare 01-01-2027 | Episode 303 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Suttum Vizhi Sudare 02-01-2027 | Episode 304 | Vijay Tv Serial",
         "id": 6754
       },
       {
         "name": "Thaai Maaman",
         "folder": "thaai-maaman",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamiltvserial"
         ],
@@ -306,8 +306,8 @@
         "sources": [
           "tamiltvserial"
         ],
-        "latest_date": "01-01-2027",
-        "latest_title": "Thendrale Mella Pesu 01-01-2027 | Episode 466 | Vijay Tv Serial",
+        "latest_date": "02-01-2027",
+        "latest_title": "Thendrale Mella Pesu 02-01-2027 | Episode 467 | Vijay Tv Serial",
         "id": 6716
       }
     ],
@@ -315,7 +315,7 @@
       {
         "name": "Annamalai Kudumbam",
         "folder": "annamalai-kudumbam",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -326,7 +326,7 @@
       {
         "name": "Ayali",
         "folder": "ayali",
-        "count": 112,
+        "count": 111,
         "sources": [
           "tamiltvserial"
         ],
@@ -337,7 +337,7 @@
       {
         "name": "Chinnan Siru Kiliye",
         "folder": "chinnan-siru-kiliye",
-        "count": 98,
+        "count": 97,
         "sources": [
           "tamiltvserial"
         ],
@@ -359,7 +359,7 @@
       {
         "name": "Idhayam",
         "folder": "idhayam",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -370,7 +370,7 @@
       {
         "name": "Karthigai Deepam",
         "folder": "karthigai-deepam",
-        "count": 199,
+        "count": 198,
         "sources": [
           "tamiltvserial"
         ],
@@ -381,7 +381,7 @@
       {
         "name": "Paarijatham",
         "folder": "paarijatham",
-        "count": 112,
+        "count": 111,
         "sources": [
           "tamiltvserial"
         ],
@@ -392,7 +392,7 @@
       {
         "name": "Salangai Oli",
         "folder": "salangai-oli",
-        "count": 115,
+        "count": 113,
         "sources": [
           "tamiltvserial"
         ],
@@ -403,7 +403,7 @@
       {
         "name": "Samanthi",
         "folder": "samanthi",
-        "count": 94,
+        "count": 93,
         "sources": [
           "tamiltvserial"
         ],
@@ -414,7 +414,7 @@
       {
         "name": "Sandhya Raagam",
         "folder": "sandhya-raagam",
-        "count": 110,
+        "count": 109,
         "sources": [
           "tamiltvserial"
         ],
@@ -425,7 +425,7 @@
       {
         "name": "Thirumangalyam",
         "folder": "thirumangalyam",
-        "count": 99,
+        "count": 98,
         "sources": [
           "tamiltvserial"
         ],
@@ -436,7 +436,7 @@
       {
         "name": "Vaagai Sooda Vaa",
         "folder": "vaagai-sooda-vaa",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
@@ -447,7 +447,7 @@
       {
         "name": "Varisu",
         "folder": "varisu",
-        "count": 113,
+        "count": 112,
         "sources": [
           "tamiltvserial"
         ],
